@@ -1,0 +1,29 @@
+body{
+    position: relative;
+}
+.class1{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 300px;
+    width: 300px;
+    margin-left: 600px;
+    top: -100px;
+    position: absolute;
+    border-radius: 100%;
+    background-color: white;
+}
+.subchild{
+    margin-left: 0px;
+    height: 200px;
+    width: 200px;
+    border-radius: 100%;
+    background-color: orange;
+}
+.class2{
+    margin-top: 200px;
+    margin-left: 400px;
+    height: 350px;
+    width: 720px;
+    background-color: green;
+}
